@@ -2,6 +2,8 @@
 
 ![Reference architecture](engineering-architecture.svg)
 
+![Detailed default network topology](network-topology.svg)
+
 ## Design and scope
 
 The root composes the RG and VNet modules with output-to-input references to establish resource ordering.

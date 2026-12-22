@@ -6,6 +6,12 @@
 
 [Engineering design notes](docs/engineering-notes.md) · [CI workflow](.github/workflows/verify.yml)
 
+## Network topology
+
+![Detailed default network topology](docs/network-topology.svg)
+
+The diagram illustrates default sample CIDRs; real sandbox choices must be reviewed against existing networks and state.
+
 ## Engineering objective
 
 A reusable Azure networking lab with a deterministic validation pipeline. The Terraform root links resource-group outputs to the VNet module instead of relying on hard-coded resource names. The network foundation intentionally includes no VM, public IP or deployed application.
