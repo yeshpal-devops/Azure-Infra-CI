@@ -1,0 +1,5 @@
+# Use your own approved sandbox subscription; prefer TF_VAR_subscription_id.
+# subscription_id = "00000000-0000-0000-0000-000000000000"
+name     = "portfolio-ci-dev"
+location = "westeurope"
+vnet_cidr = "10.0.0.0/16"
