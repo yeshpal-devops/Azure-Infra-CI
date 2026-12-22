@@ -1,15 +1,15 @@
 terraform {
+  required_version = ">= 1.9.8, < 2.0.0"
+
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = "=5.0.0"
+      version = "~> 4.57.0"
     }
   }
 }
 
-# Configure the Microsoft Azure Provider
 provider "azurerm" {
   features {}
-  subscription_id = "1f832fa0-5b4f-410c-9650-a4ef5bc628d3"
+  subscription_id = var.subscription_id
 }
-
